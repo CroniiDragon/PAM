@@ -33,3 +33,21 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Fisiere auxiliare / nu fac parte din lab
+PROJECT_CONTEXT.md
+CLAUDE.md
+.claude/
+lab v1.json
+*.docx
+
+# Build / generate
+build/
+.dart_tool/
+.flutter-plugins-dependencies
+.gradle/
+.idea/
+*.iml
+local.properties
+.env
+.DS_Store
